@@ -19,7 +19,7 @@ Tested on: Chrome, desktop size and mobile size (iPhone SE, 375px)
 - Public Website: "Backend status: ok" shows, Contact Us pop-up opens and closes
 - User Panel: Fake Login shows the protected page, Logout hides it
 - Web Admin: Save opens "Are you sure?", Yes and No both close it
-
+- Error case: with the backend stopped, Public Website shows "Backend status: not connected"
 ## Bugs found
 
 1. Web Admin: sidebar too wide on mobile, form was cut off
